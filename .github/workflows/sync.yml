@@ -1,0 +1,46 @@
+name: sync
+
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [skew-release]
+  schedule:
+    - cron: '17 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends dpkg-dev apt-utils gnupg jq
+
+      - name: Build signed indexes
+        env:
+          # skewlinux/packages is public, so the default token can read its releases.
+          GH_TOKEN: ${{ github.token }}
+          SKEW_APT_SIGNING_KEY: ${{ secrets.SKEW_APT_SIGNING_KEY }}
+          SKEW_REQUIRE_SIGNATURE: '1'
+        run: ./scripts/sync.sh
+
+      - name: Commit changed indexes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public
+          if git diff --cached --quiet; then
+            echo "No index changes."
+            exit 0
+          fi
+          git commit -m "Update APT indexes" -m "Automated sync from skewlinux/packages releases."
+          git push origin HEAD:main

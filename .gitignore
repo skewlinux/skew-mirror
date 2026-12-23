@@ -1,0 +1,6 @@
+# Downloaded .deb cache (never committed; the .debs are served from GitHub Releases)
+.cache/
+# Temporary build directories left by an interrupted sync
+.skew-sync.*/
+.skew-mirror-test.*/
+*.part
