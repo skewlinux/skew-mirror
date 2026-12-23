@@ -165,6 +165,15 @@ else
     check "SKEW_REQUIRE_SIGNATURE refuses unsigned publish" test ! -e "$TMP/required/dists/trixie"
 fi
 
+# Before the first release, without a key: CI mode exits cleanly and writes nothing.
+EMPTY=$TMP/empty-src
+mkdir -p "$EMPTY"
+if env -u SKEW_APT_SIGNING_KEY SKEW_REQUIRE_SIGNATURE=1 "$SYNC" --offline "$EMPTY" --out "$TMP/prerelease" --cache "$CACHE" 2>/dev/null; then
+    check "no packages and no key: nothing published" test ! -e "$TMP/prerelease/dists/trixie"
+else
+    report "no packages and no key: exits cleanly" 1
+fi
+
 # A vercel.json whose pool redirect points at another repo must be refused.
 BAD=$TMP/bad-repo
 mkdir -p "$BAD"

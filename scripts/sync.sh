@@ -229,6 +229,7 @@ build_indexes() {
         kept=$((kept + 1))
     done < "$WORK/manifest.sorted"
     log "indexing $kept package file(s)"
+    KEPT=$kept
 
     for arch in "${ARCHES[@]}"; do
         arch_dir=$dists/$COMPONENT/binary-$arch
@@ -325,6 +326,15 @@ main() {
     fi
 
     build_indexes
+    # Before the first release, with no signing key configured yet, there is
+    # nothing to publish: exit cleanly instead of failing the scheduled run
+    # every six hours until v1. Anything that is published still has to be
+    # signed (SKEW_REQUIRE_SIGNATURE), and with a key an empty archive is
+    # published signed as before.
+    if [[ $KEPT -eq 0 && -z ${SKEW_APT_SIGNING_KEY:-} && ! -f $OUT/dists/$SUITE/Release ]]; then
+        log "no Skew packages released yet and no signing key; nothing published"
+        return 0
+    fi
     if same_as_published; then
         log "index unchanged; nothing published"
         return 0
