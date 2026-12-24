@@ -16,3 +16,80 @@ Description: Skew Linux APT sources and pins
  (gamescope for Skew Play). Other backports packages are only installed
  when asked for.
 
+Package: skew-plymouth-theme
+Version: 0.1.0
+Architecture: all
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: plymouth (>= 22), plymouth-label
+Recommends: fonts-dejavu-core
+Filename: pool/skew-plymouth-theme-0.1.0/skew-plymouth-theme_0.1.0_all.deb
+Size: 1783740
+MD5sum: 18f00d8c0cc59a7644a316c330d68bb8
+SHA1: 87c7f3a8febbdcc596f05f0054d307dcef68fe70
+SHA256: c1f6c9be0040147959cff8961101ff1c5437cae1dc058568724cb43ab58d1e3b
+Section: x11
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Linux boot splash
+ Plymouth script theme: the amber Skew bird assembles, the wordmark
+ appears, then a loading indicator loops until boot completes. Supports
+ disk-unlock password prompts, questions, status messages and the ESC
+ switch to verbose boot output (plymouth's details plugin).
+
+Package: skew-session
+Version: 0.8.0
+Architecture: all
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: skew-apt-config, skew-compositor, skew-shell, skew-themed, skew-settingsd, skew-wallpapers, dbus-user-session, polkitd, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, foot, fonts-inter
+Recommends: skew-plymouth-theme
+Filename: pool/skew-session-0.8.0/skew-session_0.8.0_all.deb
+Size: 3284
+MD5sum: c339dd21f1e7353952a7fe7106859762
+SHA1: 51e1e8309288f2bd953bf3769f1eb40521a05f16
+SHA256: 6b8a93c305e97739d00de0ec34cf831f93eac1ad14c7c491eb3c7d675c64203b
+Section: misc
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Desktop login session
+ skew-session starts Skew Desktop from a display manager (wayland-sessions
+ entry skew.desktop) or a text console: theme exports, the Skew Shell and
+ skew-compositor on the DRM backend, inside a D-Bus session bus.
+
+Package: skew-shell
+Version: 0.7.0
+Architecture: amd64
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblayershellqtinterface6 (>= 6.1.0), libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.6.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), qt6-wayland, layer-shell-qt, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qt-labs-folderlistmodel, pkexec, curl, packagekit
+Recommends: skew-cli
+Filename: pool/skew-shell-0.7.0/skew-shell_0.7.0_amd64.deb
+Size: 332244
+MD5sum: b61a885dd0407978b9154d9e514c7898
+SHA1: 21b9cf3c39ba9e3225468feb35a088ca27915ace
+SHA256: 94186eb510a322061128330b5ed2117602a4e4d5ba692ab903047748ebe35405
+Section: x11
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Shell panels, menus, Skew Control and Skew Studio
+ skew-shell is the Qt 6 / QML shell of Skew Desktop: the bar and dock, the
+ Super+Esc system menu, Super+Space search, notifications and the component
+ gallery. The package also ships skew-control, the settings application, and
+ skew-studio, the graphical front end of the skew command (skew-cli).
+
+Package: skew-themed
+Version: 0.7.0
+Architecture: amd64
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Filename: pool/skew-themed-0.7.0/skew-themed_0.7.0_amd64.deb
+Size: 1543280
+MD5sum: 1415f6c870ce040c93d9a059af7a9b3d
+SHA1: 3ec0ecbbe3c0261d596bee9d1ccca9e6fa30311d
+SHA256: 01dd7a11bc7225f9bf2e005f4f248bbbc7332079a15bb8cb82563bb21f69b674
+Section: misc
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew theme service and portal Settings backend
+ skew-themed manages the Forma theme file, extracts palettes from wallpapers,
+ exports theme files for other applications, serves org.skewlinux.Theme1 and
+ the xdg-desktop-portal Settings backend (colour scheme, accent, motion).
+

@@ -16,3 +16,42 @@ Description: Skew Linux APT sources and pins
  (gamescope for Skew Play). Other backports packages are only installed
  when asked for.
 
+Package: skew-plymouth-theme
+Version: 0.1.0
+Architecture: all
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: plymouth (>= 22), plymouth-label
+Recommends: fonts-dejavu-core
+Filename: pool/skew-plymouth-theme-0.1.0/skew-plymouth-theme_0.1.0_all.deb
+Size: 1783740
+MD5sum: 18f00d8c0cc59a7644a316c330d68bb8
+SHA1: 87c7f3a8febbdcc596f05f0054d307dcef68fe70
+SHA256: c1f6c9be0040147959cff8961101ff1c5437cae1dc058568724cb43ab58d1e3b
+Section: x11
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Linux boot splash
+ Plymouth script theme: the amber Skew bird assembles, the wordmark
+ appears, then a loading indicator loops until boot completes. Supports
+ disk-unlock password prompts, questions, status messages and the ESC
+ switch to verbose boot output (plymouth's details plugin).
+
+Package: skew-session
+Version: 0.8.0
+Architecture: all
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: skew-apt-config, skew-compositor, skew-shell, skew-themed, skew-settingsd, skew-wallpapers, dbus-user-session, polkitd, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, foot, fonts-inter
+Recommends: skew-plymouth-theme
+Filename: pool/skew-session-0.8.0/skew-session_0.8.0_all.deb
+Size: 3284
+MD5sum: c339dd21f1e7353952a7fe7106859762
+SHA1: 51e1e8309288f2bd953bf3769f1eb40521a05f16
+SHA256: 6b8a93c305e97739d00de0ec34cf831f93eac1ad14c7c491eb3c7d675c64203b
+Section: misc
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Desktop login session
+ skew-session starts Skew Desktop from a display manager (wayland-sessions
+ entry skew.desktop) or a text console: theme exports, the Skew Shell and
+ skew-compositor on the DRM backend, inside a D-Bus session bus.
+
