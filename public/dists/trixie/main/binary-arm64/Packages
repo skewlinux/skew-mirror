@@ -16,6 +16,43 @@ Description: Skew Linux APT sources and pins
  (gamescope for Skew Play). Other backports packages are only installed
  when asked for.
 
+Package: skew-cli
+Version: 0.1.0
+Architecture: arm64
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Recommends: podman
+Filename: pool/skew-cli-0.1.0/skew-cli_0.1.0_arm64.deb
+Size: 484252
+MD5sum: 549f0e8739203456a462f57c181b108e
+SHA1: 78bd9c8da99fccf102c69382bca5dfa4dee166f1
+SHA256: 27fa235a4c346c2205135b55536dfc866eb100da05434ac64036829e814a75a3
+Section: devel
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew project command line (skew)
+ skew sets up project folders (.skew/project.toml), detects their toolchains,
+ keeps a per-user list of trusted projects pinned to the project file's hash,
+ and starts the project's services as Podman containers only once trusted.
+
+Package: skew-compositor
+Version: 0.7.0
+Architecture: arm64
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: libc6 (>= 2.39), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.2), libinput10 (>= 1.19.1), libseat1 (>= 0.5.0), libudev1 (>= 183), libxkbcommon0 (>= 0.5.0), libgl1-mesa-dri, libegl-mesa0, xkb-data
+Filename: pool/skew-compositor-0.7.0/skew-compositor_0.7.0_arm64.deb
+Size: 3305904
+MD5sum: fcf85090c6a8163634f5f178c1a37ced
+SHA1: c18d9da6897e5c29ff4bec80cfd82bdc2157fb02
+SHA256: 4c4889e46289eb7f59db160fa7ead37ea48cedc0371f80fd3eafac8a9622c128
+Section: x11
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Desktop Wayland compositor
+ skew-compositor runs the Skew Desktop: tiling and floating layouts,
+ workspaces, layer-shell panels, XWayland, wlr-screencopy and the DRM
+ backend used by the skew-session login session.
+
 Package: skew-installer
 Version: 0.7.0
 Architecture: all
