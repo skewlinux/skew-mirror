@@ -16,6 +16,48 @@ Description: Skew Linux APT sources and pins
  (gamescope for Skew Play). Other backports packages are only installed
  when asked for.
 
+Package: skew-installer
+Version: 0.7.0
+Architecture: all
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: calamares, calamares-settings-debian, squashfs-tools, dosfstools, python3-toml, sudo, curl, gpg, skew-settingsd, skew-session, skew-snapshots
+Filename: pool/skew-installer-0.7.0/skew-installer_0.7.0_all.deb
+Size: 43020
+MD5sum: 6c0fdba41d7fd61469fe9450c73cb5bc
+SHA1: 4b78dcb922139687774426475645e0172cebc19b
+SHA256: b022b0ee3edb3538dc7ed664634d1d591a4f76982c2abe0b827f262e16358729
+Section: admin
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Linux installer (live image only)
+ Calamares configuration and branding for installing Skew Linux from the
+ live image, with Skew's own steps for the keyboard shortcut preset and the
+ web browser. Reuses the helper jobs of calamares-settings-debian. Removed
+ from the installed system at the end of the installation.
+
+Package: skew-play
+Version: 0.1.0
+Architecture: all
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: skew-session (>= 0.8.0), gamescope (>= 3.16), bash, python3, systemd
+Recommends: steam-installer, mangohud
+Filename: pool/skew-play-0.1.0/skew-play_0.1.0_all.deb
+Size: 13364
+MD5sum: 16d76f2e2566f8298186955436cff8f8
+SHA1: db1b5401cfad0f83635b545abf3bb0240c6bd548
+SHA256: 985432f60f1f1ee57d2bacf832da7cb242b3a042b31fa4939c58d094f9c9c038
+Section: games
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Play: SteamOS-style gaming mode for Skew Linux
+ Gaming mode runs Steam's gaming UI (-gamepadui) inside gamescope, using
+ ChimeraOS's gamescope-session and gamescope-session-steam (MIT). Enter it
+ from Skew Desktop's Gaming Mode entry; Steam's "Switch to Desktop" goes
+ back. Both happen in the same login (skew-session).
+ .
+ gamescope comes from Debian's trixie-backports. Steam itself is not
+ included: steam-installer (contrib, needs i386) downloads it on first use.
+
 Package: skew-plymouth-theme
 Version: 0.1.0
 Architecture: all
@@ -54,4 +96,43 @@ Description: Skew Desktop login session
  skew-session starts Skew Desktop from a display manager (wayland-sessions
  entry skew.desktop) or a text console: theme exports, the Skew Shell and
  skew-compositor on the DRM backend, inside a D-Bus session bus.
+
+Package: skew-snapshots
+Version: 0.8.0
+Architecture: all
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: snapper, btrfs-progs, util-linux, overlayroot
+Filename: pool/skew-snapshots-0.8.0/skew-snapshots_0.8.0_all.deb
+Size: 7252
+MD5sum: d2ae4b590f1dfbf84c42ec9050e110fa
+SHA1: b3191a9a310b617f1b429008e3e6f3e4eb39e303
+SHA256: 4ca865e75541ed25e603b053403bcebdff19d9b2cb54639cdd42ae91604a283a
+Section: admin
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Linux system snapshots and rollback
+ skew-snapshots-setup configures snapper for a Btrfs root in Skew's
+ subvolume layout (@, @home, @snapshots, @var_log); snapper's APT hook then
+ snapshots the system before and after every package change.
+ skew-rollback makes any snapshot the system from the next boot by swapping
+ the @ subvolume, which works with Debian's unmodified GRUB, and can undo it.
+ GRUB gets a "Skew snapshots" submenu that boots any recent snapshot with
+ a throwaway layer over it (overlayroot), to check it before rolling back.
+
+Package: skew-wallpapers
+Version: 1.0.0
+Architecture: all
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Filename: pool/skew-wallpapers-1.0.0/skew-wallpapers_1.0.0_all.deb
+Size: 9200400
+MD5sum: 09b8fa26392d3022efc80001004d472b
+SHA1: 14161d1dd0112179a337135433ca7f1002284172
+SHA256: 5da433445d6c7c6af6ff4cd242678d3b7b7eea0805a1f417ed7432771aa12d0d
+Section: x11
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Linux wallpapers
+ The official Skew wallpapers (orbs, rounded geometry and horizons in amber,
+ sage, ocean, rose, lavender and mono), each with a matching Forma theme file
+ so choosing a wallpaper also sets the desktop colours.
 
