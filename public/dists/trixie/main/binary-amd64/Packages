@@ -16,6 +16,23 @@ Description: Skew Linux APT sources and pins
  (gamescope for Skew Play). Other backports packages are only installed
  when asked for.
 
+Package: skew-apt-config
+Version: 0.1.1
+Architecture: all
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: debian-archive-keyring, ca-certificates
+Filename: pool/skew-apt-config-0.1.1/skew-apt-config_0.1.1_all.deb
+Size: 2040
+MD5sum: ed1561573f7906d61d3e035398ab92ad
+SHA1: dc6dff45c05bf108faed2838a0e1eb9bea0eb1d3
+SHA256: fe6ffcc06bf5589ebb7936969aa498541844b20610b07a8a04f4456238409ff1
+Section: admin
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Linux APT sources and pins
+ Enables the signed Skew Linux archive and Debian 13 backports.
+ Pins gamescope for Skew Play. Other backports are opt-in.
+
 Package: skew-cli
 Version: 0.1.0
 Architecture: amd64
