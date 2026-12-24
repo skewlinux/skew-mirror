@@ -151,6 +151,24 @@ Description: Skew Desktop login session
  entry skew.desktop) or a text console: theme exports, the Skew Shell and
  skew-compositor on the DRM backend, inside a D-Bus session bus.
 
+Package: skew-settingsd
+Version: 0.7.1
+Architecture: amd64
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: dbus-user-session
+Filename: pool/skew-settingsd-0.7.1/skew-settingsd_0.7.1_amd64.deb
+Size: 1382332
+MD5sum: f344f5965ae47a5fc95edd7753049ae1
+SHA1: 8f79cd91e97c8adcaef1380500318ac37ff9c704
+SHA256: 066a0c9a3aa5e544dfb793d2fa1acbd3a5619134f6b66e7c7eaa50c8571335fd
+Section: misc
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew desktop settings service (org.skewlinux.Settings1)
+ skew-settingsd gives Skew Control typed, validated access to the desktop
+ settings in ~/.config/skew/compositor.toml. It is started by D-Bus
+ activation and exits with the session bus.
+
 Package: skew-shell
 Version: 0.7.0
 Architecture: amd64
@@ -162,6 +180,26 @@ Size: 332244
 MD5sum: b61a885dd0407978b9154d9e514c7898
 SHA1: 21b9cf3c39ba9e3225468feb35a088ca27915ace
 SHA256: 94186eb510a322061128330b5ed2117602a4e4d5ba692ab903047748ebe35405
+Section: x11
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Shell panels, menus, Skew Control and Skew Studio
+ skew-shell is the Qt 6 / QML shell of Skew Desktop: the bar and dock, the
+ Super+Esc system menu, Super+Space search, notifications and the component
+ gallery. The package also ships skew-control, the settings application, and
+ skew-studio, the graphical front end of the skew command (skew-cli).
+
+Package: skew-shell
+Version: 0.7.1
+Architecture: amd64
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblayershellqtinterface6 (>= 6.1.0), libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.6.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), qt6-wayland, layer-shell-qt, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qt-labs-folderlistmodel, pkexec, curl, packagekit
+Recommends: skew-cli
+Filename: pool/skew-shell-0.7.1/skew-shell_0.7.1_amd64.deb
+Size: 334520
+MD5sum: 9db1514af8e06f51e21b22150bfd38d1
+SHA1: 0045e57dc1e62d94134d4c651d446ab843270123
+SHA256: bd2ea2ef7d7413f948821c617155de140c305cf5e524a0c4d9eadf1283c3047a
 Section: x11
 Priority: optional
 Homepage: https://github.com/skewlinux/skew
@@ -203,6 +241,24 @@ Size: 1543280
 MD5sum: 1415f6c870ce040c93d9a059af7a9b3d
 SHA1: 3ec0ecbbe3c0261d596bee9d1ccca9e6fa30311d
 SHA256: 01dd7a11bc7225f9bf2e005f4f248bbbc7332079a15bb8cb82563bb21f69b674
+Section: misc
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew theme service and portal Settings backend
+ skew-themed manages the Forma theme file, extracts palettes from wallpapers,
+ exports theme files for other applications, serves org.skewlinux.Theme1 and
+ the xdg-desktop-portal Settings backend (colour scheme, accent, motion).
+
+Package: skew-themed
+Version: 0.7.1
+Architecture: amd64
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Filename: pool/skew-themed-0.7.1/skew-themed_0.7.1_amd64.deb
+Size: 1534772
+MD5sum: 175d6b8fc4642528c8fe5f529af8898d
+SHA1: 9e03fda80c6ad9ee8282de93a8e7a947236d8923
+SHA256: 61697a4e44b5eaad7f87ec1c635d2feae628170f9714ed8acc80519b1e7ec6a7
 Section: misc
 Priority: optional
 Homepage: https://github.com/skewlinux/skew
