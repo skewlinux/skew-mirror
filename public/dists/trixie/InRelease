@@ -1,0 +1,47 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64 arm64 all
+Codename: trixie
+Components: main
+Date: Thu, 24 Dec 2026 11:28:13 +0000
+Acquire-By-Hash: no
+Description: Skew Linux package archive
+Label: Skew Linux
+Origin: Skew Linux
+Suite: trixie
+MD5Sum:
+ dfa3cb8a7dfc0da36856cfaafa6ef1f2              677 main/binary-all/Packages
+ 08bf29ee577f2135e3b060e693fd2e9e              463 main/binary-all/Packages.gz
+ dfa3cb8a7dfc0da36856cfaafa6ef1f2              677 main/binary-amd64/Packages
+ 08bf29ee577f2135e3b060e693fd2e9e              463 main/binary-amd64/Packages.gz
+ dfa3cb8a7dfc0da36856cfaafa6ef1f2              677 main/binary-arm64/Packages
+ 08bf29ee577f2135e3b060e693fd2e9e              463 main/binary-arm64/Packages.gz
+SHA1:
+ 110906991518c47de0bd318ddcbc100a499cdcdf              677 main/binary-all/Packages
+ f01cb564ea22070433b95ddf9724f94c36446e83              463 main/binary-all/Packages.gz
+ 110906991518c47de0bd318ddcbc100a499cdcdf              677 main/binary-amd64/Packages
+ f01cb564ea22070433b95ddf9724f94c36446e83              463 main/binary-amd64/Packages.gz
+ 110906991518c47de0bd318ddcbc100a499cdcdf              677 main/binary-arm64/Packages
+ f01cb564ea22070433b95ddf9724f94c36446e83              463 main/binary-arm64/Packages.gz
+SHA256:
+ 9161f2576456932aa4d5a6eca36ef6bb6c51568ba480315e9998fc66e2de87b5              677 main/binary-all/Packages
+ 823f30985c524b90fc07afa211bdcf81a7f07d2af666e488eb608b84574e7374              463 main/binary-all/Packages.gz
+ 9161f2576456932aa4d5a6eca36ef6bb6c51568ba480315e9998fc66e2de87b5              677 main/binary-amd64/Packages
+ 823f30985c524b90fc07afa211bdcf81a7f07d2af666e488eb608b84574e7374              463 main/binary-amd64/Packages.gz
+ 9161f2576456932aa4d5a6eca36ef6bb6c51568ba480315e9998fc66e2de87b5              677 main/binary-arm64/Packages
+ 823f30985c524b90fc07afa211bdcf81a7f07d2af666e488eb608b84574e7374              463 main/binary-arm64/Packages.gz
+SHA512:
+ 397889bbb354545634e2e91bb1413d65a811900e553c6d78951f2b2ee3dd748dbb2a4d05d5cb64227146ae1b1a81324f67162783d20818eef6293ffb45586185              677 main/binary-all/Packages
+ 6de9d3b08d40bcf7c39b220d9fb7f8aab747d611f1af0f99aa9e4f73f6171eb10135cab004ebdb8755ab566076e501f93380c88b7ce0d172c2cfa31bcd04bb5e              463 main/binary-all/Packages.gz
+ 397889bbb354545634e2e91bb1413d65a811900e553c6d78951f2b2ee3dd748dbb2a4d05d5cb64227146ae1b1a81324f67162783d20818eef6293ffb45586185              677 main/binary-amd64/Packages
+ 6de9d3b08d40bcf7c39b220d9fb7f8aab747d611f1af0f99aa9e4f73f6171eb10135cab004ebdb8755ab566076e501f93380c88b7ce0d172c2cfa31bcd04bb5e              463 main/binary-amd64/Packages.gz
+ 397889bbb354545634e2e91bb1413d65a811900e553c6d78951f2b2ee3dd748dbb2a4d05d5cb64227146ae1b1a81324f67162783d20818eef6293ffb45586185              677 main/binary-arm64/Packages
+ 6de9d3b08d40bcf7c39b220d9fb7f8aab747d611f1af0f99aa9e4f73f6171eb10135cab004ebdb8755ab566076e501f93380c88b7ce0d172c2cfa31bcd04bb5e              463 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQRcLYtMc6GDehbM5t3AF8285k1elgUCay0BzQAKCRDAF8285k1e
+lhlPAP9qj9wbnCLujkhhR+7GY6LQp/A7BKxFNPpHMvxKJjoC4gEA5cLODxJ3Wquq
+FmDZr9vnKLatKb04qP55L0F6MC8AWw0=
+=34cp
+-----END PGP SIGNATURE-----

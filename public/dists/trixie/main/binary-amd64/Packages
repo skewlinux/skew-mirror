@@ -1,0 +1,18 @@
+Package: skew-apt-config
+Version: 0.1.0
+Architecture: all
+Maintainer: Skew Linux developers <noreply@skewlinux.invalid>
+Depends: debian-archive-keyring
+Filename: pool/skew-apt-config-0.1.0/skew-apt-config_0.1.0_all.deb
+Size: 1564
+MD5sum: 97521bf56965b4f54d08c2ce211b785e
+SHA1: 9bc4a254dc06beb3cbb1bf23c962e6dc93e6222d
+SHA256: 8a56852107c392f6432424c83340ed43e0387434a47c6094e4f717be1d00c49f
+Section: admin
+Priority: optional
+Homepage: https://github.com/skewlinux/skew
+Description: Skew Linux APT sources and pins
+ Enables Debian 13 backports and pins the packages Skew takes from there
+ (gamescope for Skew Play). Other backports packages are only installed
+ when asked for.
+
